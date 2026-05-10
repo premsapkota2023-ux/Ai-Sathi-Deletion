@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/delete-account"
+  to = "/aisathi-delete-account"
+  status = 301
